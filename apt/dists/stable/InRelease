@@ -5,28 +5,28 @@ Origin: TapCorrect
 Label: TapCorrect
 Suite: stable
 Codename: stable
-Version: 2026.12.28.1310
-Date: Mon, 28 Dec 2026 12:16:00 UTC
+Version: 2026.12.28.1333
+Date: Mon, 28 Dec 2026 12:43:39 UTC
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
 Description: Autocorrect and word suggestions, like on a phone
 SHA256:
- f8618308b26ac41a1b812671b3e0aa24fe6b53bbe4927d90d9d12d588fb3aa58 1514 main/binary-amd64/Packages
- 0d5a004ecfe850a1234feacd229d45c8c6a29c1a8c38d7eacc0083fc34f69953 912 main/binary-amd64/Packages.gz
+ f1700442fa7e12276f9e1ef7f7ee37418d1b30438fbcc628ed6d150412f590cf 1514 main/binary-amd64/Packages
+ 80d8b269e3ac12b7b5be68b950f9b2823c52260427ca458e6c1f81220e24d497 912 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEVztZz4lCBn5lc2C0Na0CRivakwIFAmsyUwAACgkQNa0CRiva
-kwLQzA/+Kc8YChvQwFk5m4osjnVz1x43MuzsYtK/9esD7yPCeyRrpYRRiVGY9M5N
-ynZQjAZZ7kIB1HZWQ7NjEJ8M9jZ27Qgt0dlnUdJxvZXQwyZ5stnGCGhDB3aBBQzs
-9LrJgCPIwmpDtlEv6LIQQRW4kjn+k8m3Gv3pxHGxQIjKZ6Oqv9OR2YsW7t8xq4C2
-pSWGny6BAZqbSbFvZsqb2lGgk7+g8aWbFBWWFS9HKNsLZJFtU0lzCZMDfQr4gzeF
-L+SVxH3YxgtrPL/ugPV3w2CbIxnxf7Y2KMyks2DYhLaQ7BDrJvobA4k6GMwvdWii
-Is90KSO5qHq8fAVgDIEiIBmJIu3Jo8N1FKFz+MDWO2ogc0quKYVtKBhD7OvreSBT
-/D8lBx36bfssr2+tuPUyTcgqCR5wwvArK5kVDSWIZ5Bxn1Q3UIvQZ4GmQCKipVVa
-tlgicoEkaSj36x6sEX6q38FxPF/mfpaWvlxbBrNLnc0zZM58VSJRftnU7Si5G0LS
-fUW0Zu6oNO0TySe9KcmRLA9Lh+MX+H4pqqKBLDbXqb7jCUh9EKaLyM/jEJLWVbXU
-ZEcs9ViAb4zS6aF/vuFSy//0/Ja8IvhoDv+6/LK1p/SMaJ8kfbt1oUuzo0JQQjp1
-k6PrE8wxa1SQfBvMNKkcn13KmW3TtWPKYFKtCEtqa377eL9cVeU=
-=BXSU
+iQIzBAEBCAAdFiEEVztZz4lCBn5lc2C0Na0CRivakwIFAmsyWXsACgkQNa0CRiva
+kwI2wRAAky450lKbLRz0sslH9iivhExGBUmG/Rx0gQUSzh4YNDwcQ6hdjEobx0I2
+JNyLAKGK7O1zDhyq7EzjR8QmO5ixPSp3BDa7YanYCCx6a7sQgntIWbDCMlprdJlZ
+mpKG/ysk2E5ArW3jnC4aqVfsioyFglL78x8R/oTGFXG6CLA/M06r59x692kh6tRb
+WpRhj0PzaRQ2CorD+iyxuSxBX0ke02I5xr3NhH29aFzzYgDPeuS7D8uRBr09ZqNL
+4CZkTHg6ZWJYTr7BzXfkimTJdwomkLKf7rQzaduSB2hXtNBKN5W1bYv8vpXULhu7
+TkFIOCSgENc1h4o+QxOvEk4f4I/jLuXjOnqNyBDTGE6u0qp1bRYD/VXoJJE4Xy6z
+EZtpHRLdnWvu1s3oAt5z3Ddx57CJRWnE8HDvhzlDc1W3hyjwS5HgLPxjT3ZHrYWL
+hwAoeBlt0LN5bz38ew94ZGIKju+l+6yp0iCUo0Rk8aHc1J4PQrQd4hnf08AkHf1Q
+nHZDwpc25ggr5T6HaoNFPF3MFVJQGD1Z+l8n6cBXgfqEsFDBre+k6nadgB83Hp9y
+zjirTMqFe9w0+x51towTvShu+Kr7wa44T9DHHkbG9DDszUJl5SToIUp9nzhKbjms
+8tUJf6eJ6TAXCleoTS0SSFhXnSLGukrlNZFr6r4Pwr54/rD6jrg=
+=qfKu
 -----END PGP SIGNATURE-----
