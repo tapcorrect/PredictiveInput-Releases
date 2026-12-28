@@ -1,18 +1,18 @@
 Package: tapcorrect
 Architecture: amd64
-Version: 2026.12.28.1333
+Version: 2026.12.28.1415
 Priority: optional
 Section: utils
 Maintainer: TapCorrect <hello@tapcorrect.com>
-Installed-Size: 11968
-Depends: ibus, libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.13.8), libibus-1.0-5 (>= 1.5.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13), libx11-6, libxext6, libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.5.0)
+Installed-Size: 11988
+Depends: ibus, libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.13.8), libibus-1.0-5 (>= 1.5.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13), libx11-6, libxext6, libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.5.0)
 Suggests: gnome-shell
-Filename: pool/tapcorrect_2026.12.28.1333_amd64.deb
-Size: 5664404
-MD5sum: cb6745d03f5199b6e883f45d0a555227
-SHA1: 11645ea4b44d12b4b5d8b68daee25a18e13ebefa
-SHA256: 4c5cf2eef62d0b8bb63510dbc58b515ac16040c270539e0310ae04870738bb72
-SHA512: b4cd706ef1e86a492a8b711b9efd93890694ee4342c93ec240be96c1a112880b37e42bfcf1b99a7c348d0c474791ec92745942d27b38d1eecd24243efa5f6aa8
+Filename: pool/tapcorrect_2026.12.28.1415_amd64.deb
+Size: 5669872
+MD5sum: 563b40b092df1dbedc741061238a7454
+SHA1: 28603e8c4bbedc403d75bdb10aa837e43683b0a0
+SHA256: 3e41776bbba023f177a65dd17a3e278dd2f44697e87e02d10b658ff1ac971be8
+SHA512: 277040f3c9726e2fd110ac538dccef578752134e594a24f87300ab7592c3fee48f37656ab6e0cc5f4f8c686db3169da0497afc60fec1d9cafa73633b684c7ccc
 Homepage: https://tapcorrect.com
 Description: Autocorrect and word suggestions, like on a phone
  TapCorrect corrects typos and suggests words while you type, in every
