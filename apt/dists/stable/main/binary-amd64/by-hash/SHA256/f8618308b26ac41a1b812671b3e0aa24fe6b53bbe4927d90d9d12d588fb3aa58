@@ -1,0 +1,27 @@
+Package: tapcorrect
+Architecture: amd64
+Version: 2026.12.28.1310
+Priority: optional
+Section: utils
+Maintainer: TapCorrect <hello@tapcorrect.com>
+Installed-Size: 11968
+Depends: ibus, libadwaita-1-0 (>= 1.5~beta), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.79.0), libgtk-4-1 (>= 4.13.8), libibus-1.0-5 (>= 1.5.1), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13), libx11-6, libxext6, libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.5.0)
+Suggests: gnome-shell
+Filename: pool/tapcorrect_2026.12.28.1310_amd64.deb
+Size: 5711020
+MD5sum: 917bbb8b4e7d18cd456543016c5866c2
+SHA1: 08e2a708d2f35e107ea5e9c217a996d0628769b1
+SHA256: 9873130a1d28918d8ab41563af1eb029c1aa65834415a6325c373c8973133a2a
+SHA512: 7194daa58a63d53b866e9ee7655ada59124db45187a03bf66408a30168b7f51a70a4ced888270491fd9add3f67eaa7cc2d68736e87b8c7a9f4960c5c60fbd133
+Homepage: https://tapcorrect.com
+Description: Autocorrect and word suggestions, like on a phone
+ TapCorrect corrects typos and suggests words while you type, in every
+ app, with a bar of three words above the cursor: Space takes the
+ highlighted word, Backspace right after gives back what you typed.
+ English, German and Spanish; everything stays on this computer.
+ .
+ It is an IBus input method. After installing, log out and in once: it is
+ then added as an input source next to your keyboard layout, and on GNOME
+ its extension draws the bar. The settings are in the input source menu
+ and in the app list ("TapCorrect").
+

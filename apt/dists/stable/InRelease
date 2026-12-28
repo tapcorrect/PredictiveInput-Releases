@@ -1,0 +1,32 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: TapCorrect
+Label: TapCorrect
+Suite: stable
+Codename: stable
+Version: 2026.12.28.1310
+Date: Mon, 28 Dec 2026 12:16:00 UTC
+Architectures: amd64
+Components: main
+Acquire-By-Hash: yes
+Description: Autocorrect and word suggestions, like on a phone
+SHA256:
+ f8618308b26ac41a1b812671b3e0aa24fe6b53bbe4927d90d9d12d588fb3aa58 1514 main/binary-amd64/Packages
+ 0d5a004ecfe850a1234feacd229d45c8c6a29c1a8c38d7eacc0083fc34f69953 912 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEVztZz4lCBn5lc2C0Na0CRivakwIFAmsyUwAACgkQNa0CRiva
+kwLQzA/+Kc8YChvQwFk5m4osjnVz1x43MuzsYtK/9esD7yPCeyRrpYRRiVGY9M5N
+ynZQjAZZ7kIB1HZWQ7NjEJ8M9jZ27Qgt0dlnUdJxvZXQwyZ5stnGCGhDB3aBBQzs
+9LrJgCPIwmpDtlEv6LIQQRW4kjn+k8m3Gv3pxHGxQIjKZ6Oqv9OR2YsW7t8xq4C2
+pSWGny6BAZqbSbFvZsqb2lGgk7+g8aWbFBWWFS9HKNsLZJFtU0lzCZMDfQr4gzeF
+L+SVxH3YxgtrPL/ugPV3w2CbIxnxf7Y2KMyks2DYhLaQ7BDrJvobA4k6GMwvdWii
+Is90KSO5qHq8fAVgDIEiIBmJIu3Jo8N1FKFz+MDWO2ogc0quKYVtKBhD7OvreSBT
+/D8lBx36bfssr2+tuPUyTcgqCR5wwvArK5kVDSWIZ5Bxn1Q3UIvQZ4GmQCKipVVa
+tlgicoEkaSj36x6sEX6q38FxPF/mfpaWvlxbBrNLnc0zZM58VSJRftnU7Si5G0LS
+fUW0Zu6oNO0TySe9KcmRLA9Lh+MX+H4pqqKBLDbXqb7jCUh9EKaLyM/jEJLWVbXU
+ZEcs9ViAb4zS6aF/vuFSy//0/Ja8IvhoDv+6/LK1p/SMaJ8kfbt1oUuzo0JQQjp1
+k6PrE8wxa1SQfBvMNKkcn13KmW3TtWPKYFKtCEtqa377eL9cVeU=
+=BXSU
+-----END PGP SIGNATURE-----
