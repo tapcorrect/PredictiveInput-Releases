@@ -1,3 +1,3 @@
-2026.12.29.1236
-https://raw.githubusercontent.com/tapcorrect/PredictiveInput-Releases/main/tapcorrect_2026.12.29.1236_amd64.deb
-182b84d0bacdb3debb03c1d391947568f5bb3c7f639bbfacdf7ffaf1a687162f
+2026.12.29.1520
+https://raw.githubusercontent.com/tapcorrect/PredictiveInput-Releases/main/tapcorrect_2026.12.29.1520_amd64.deb
+604abc66564bb31be004bb6a037861d32049e299898dbca0a3826121db07411e
