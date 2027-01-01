@@ -2,12 +2,12 @@ Origin: TapCorrect
 Label: TapCorrect
 Suite: stable
 Codename: stable
-Version: 2027.1.1.1508
-Date: Fri, 01 Jan 2027 14:40:37 UTC
+Version: 2027.1.1.2300
+Date: Fri, 01 Jan 2027 22:42:43 UTC
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
 Description: Autocorrect and word suggestions, like on a phone
 SHA256:
- 865479d35327b65eb705fa6723509d42427d4b3606687681f4c375a480a10fb7 1521 main/binary-amd64/Packages
- 643f8eb1797e24dd5e22a77e253309993bd4cef6e0e088358acac0e60707b495 921 main/binary-amd64/Packages.gz
+ 765566a8a66bddfd5d7600db21dac78dcb7bd985175f90413cec0b532ba56403 1521 main/binary-amd64/Packages
+ 9df565d210a7b092f8237bcb7dc782c02d95e411c5737b53db17f76dbda7483f 922 main/binary-amd64/Packages.gz

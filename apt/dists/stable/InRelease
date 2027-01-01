@@ -5,28 +5,28 @@ Origin: TapCorrect
 Label: TapCorrect
 Suite: stable
 Codename: stable
-Version: 2027.1.1.1508
-Date: Fri, 01 Jan 2027 14:40:37 UTC
+Version: 2027.1.1.2300
+Date: Fri, 01 Jan 2027 22:42:43 UTC
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
 Description: Autocorrect and word suggestions, like on a phone
 SHA256:
- 865479d35327b65eb705fa6723509d42427d4b3606687681f4c375a480a10fb7 1521 main/binary-amd64/Packages
- 643f8eb1797e24dd5e22a77e253309993bd4cef6e0e088358acac0e60707b495 921 main/binary-amd64/Packages.gz
+ 765566a8a66bddfd5d7600db21dac78dcb7bd985175f90413cec0b532ba56403 1521 main/binary-amd64/Packages
+ 9df565d210a7b092f8237bcb7dc782c02d95e411c5737b53db17f76dbda7483f 922 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEVztZz4lCBn5lc2C0Na0CRivakwIFAms3uuUACgkQNa0CRiva
-kwKhRRAAkZ8Nu+rBXA9O5yyVUY+RmW9nrCfD7aZeBdOKK6JO8P++eo5uGRYgGKQy
-o4Sw4Qym1onpvjN7HkN4DbWmrpbw/jaE6a9eTAmhWrn6AYHMIichNU6sXa68ag9N
-r2ScseNgIZEgBLOtE5yZ7EmLkAxNoHb0YflychG9MRkl6GSCWDgEzke/3elWnJJW
-vXg/biLf0X+yHgauwGWNFjJqbVOvAvYVIaIbgvP48qkw9UFhuq8Cwg6NfbVJ5BmW
-lpQkFDQEHG9RMTCYaAxRH96xFlrnTh7nSawoXD9wsm839fdXsDXBIEN8XuZLBjdl
-vd4NT/yEtixOplRtJQnejeCXT/935L/0OjqNQfcClfVIP7qrn/CZZn7eRbu0fo5k
-kGqsq+4Xrir1H6OlPIRBrTd/RXpB64cxePdrLvvdGOT2kVnh3nmmDuD3rDXj2AIV
-3kZ1SBlEC0McZ/hfHvupMbYJO1jD9JUhyYfk0pLUQFQF5hen85/1b2Mwov+XAo7y
-+NUCh+GHn8ueHtgZvijOq4dbAgvVo+p94wB7QSx4eaDFljVwbY1b5XqhInXjQT2T
-lB0wKL5q210P6VfV1t5qb5GZNb4BCCd5s44+N3SIoBptUTjYYxJx8NNriykTSDDI
-afxQ1jXeCuL+3oxm8web22hR9xWDZJa0lOeJfSTXyiUMTf2mmzk=
-=+8cd
+iQIzBAEBCAAdFiEEVztZz4lCBn5lc2C0Na0CRivakwIFAms4K+MACgkQNa0CRiva
+kwLf4w/9HqjivoSlVeS5QCA/MqYiOApp3NR+wGYCAzDpzynwqQI6pwaDCASvH+xB
+26lmjk/zIQ+ok5fB3NiyKzjdTzb0L699X7UNKZKO73AgZQbDhFJpheWU8EfnQmGe
+QFMi4gDNMtACJ27SYEIFN5ClrPHx5OisMCCeGHZgnW1NUGu2j01FbIRZZRIciO/B
+PC5fsypGc8HOrg9NwYVIhTwjaacqhNonvRXER+g0OfstMQSq7AAGMUAw0pGhCncW
+0q6lZp39GVE3VMD69Q+O1SwIfwzFABfvh0B1BJjB5sd8tYWTRL+zOA76X3aFSMtk
+LbTsLuZKHXfsABO49piBmdjyVDdj8iIoDLK13UpXH41bQaqRWBXruBrDN4p8B9FT
+mQYDSGoP8u16BdQ3BitTEAZQ08qM9g/pkLrgANVu1qPd4nFhdACetZrKsfAbiIjt
+E3HjWcyv/1QfZaOJot+9+A799ERnxTh+VOAc7A0ZRYpKCSfRqCrLVvyOmkrQ7VD0
+bj1S28NkEaposvgSz09+es8TNimoBRCL2eSDPls6ZzWzilGdhI0htEq8BqLdGtUM
+cc8gOMQvtw0O3AiKM3I/z9Lb/Rrm+hdsehZR7aumC3jpOpU4iCqWIG5iqR+NY2A2
+vgjG5z2c9mlyfrfBW8+KSG/P9NrzXIAgDYbaUL68/jZ2XjoHKBg=
+=t0j9
 -----END PGP SIGNATURE-----
