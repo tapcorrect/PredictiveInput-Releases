@@ -1,0 +1,3 @@
+2027.1.1.1532
+https://github.com/tapcorrect/PredictiveInput-Releases/releases/download/mac-v2027.1.1.1532/TapCorrect-Mac-2027.1.1.1532.dmg
+1913aae82b77206948252404fb7a7161318e8c4517cf553aaa2440407a8b4bf0
