@@ -1,4 +1,4 @@
-2027.1.1.1532
-https://github.com/tapcorrect/PredictiveInput-Releases/releases/download/mac-v2027.1.1.1532/TapCorrect-Mac-2027.1.1.1532.zip
-f37749c026b96459dacb5945c47010da3d6d33195054f01f68c47355376a53a1
-3fa5f7b7652204f5857a04aedf4126c71968f9c8d267f7089b10bdf32ed03968e8e1a2af9eee1f3bfd45c246f03d4bb1df24df34f1d73d8394acf04b39253f5a
+2027.1.1.1900
+https://github.com/tapcorrect/PredictiveInput-Releases/releases/download/mac-v2027.1.1.1900/TapCorrect-Mac-2027.1.1.1900.zip
+b1883199df8a0fcfd0ca069d00537a20870154468e3b78fcb3069ccc5cae095e
+ec75bd9147a91222e003cf7d680e5514edef53eb4876926b82202344808757bf0ba60c7c78acd6dec626f1af3d5efa577e12bc619c66cceeefd11de43592eba3
