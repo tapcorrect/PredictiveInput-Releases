@@ -1,4 +1,4 @@
-2027.1.1.103
-https://raw.githubusercontent.com/tapcorrect/PredictiveInput-Releases/main/TapCorrect-Setup-2027.1.1.103.exe
-a9096f147119561a639272559b3d05fc059f3187e2bc63d2e7d0744494eb9a03
-973542c052de402c42143240b5abb90bdf51842bb12be25889c0e917cabd45c7a250ffe0dadc246429c695328bcfc2797424b283f2d1ad8eecbf12aec6309808
+2027.1.1.1508
+https://raw.githubusercontent.com/tapcorrect/PredictiveInput-Releases/main/TapCorrect-Setup-2027.1.1.1508.exe
+e246c464a2795099313458995dc9a62a8bc4f96fb9be1474e90fac76389b71c6
+25cb05f487a6bb7da6de5b6192ca358f635083ea8841adec67f727da8191e3f5f2d6f89d2e85836f7a69f209cd97a141973ba2c6bc918ee4172a4ade678214b3
